@@ -1,0 +1,19 @@
+{
+  "name": "supabase_learn",
+  "version": "1.0.0",
+  "description": "Learn Supabase feature and Explore Supabase Also try to connect with node js",
+  "license": "ISC",
+  "author": "Mohd-Shahvez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@prisma/client": "^7.10.1",
+    "prisma": "^7.10.1"
+  }
+}
